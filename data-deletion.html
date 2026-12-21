@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Удаление данных / Data Deletion — Форма (Forma)</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e8ecf1;
+      --muted: #9aa4b2;
+      --accent: #3b82f6;
+      --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #2563eb;
+        --border: #e5e7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h1 { margin-top: 0; font-size: 1.7rem; }
+    h2 { margin-top: 24px; font-size: 1.15rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-nav">
+      <a href="#ru">Русский</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- RUSSIAN -->
+    <section id="ru" class="card">
+      <h1>Удаление данных в приложении «Форма — Дневник тренировок» (Forma)</h1>
+      <p class="meta">
+        Приложение: <strong>Форма — Дневник тренировок (com.forma.forma_app)</strong><br />
+        Разработчик: <strong>Fitness_Forma</strong><br />
+        Контактный e-mail: <strong>vlakin3301.info@gmail.com</strong>
+      </p>
+
+      <p>
+        Приложение <strong>«Форма»</strong> не требует регистрации и <strong>не хранит ваши данные на серверах разработчика</strong>.
+        Все данные находятся под вашим полным контролем.
+      </p>
+
+      <h2>Пошаговая инструкция по удалению данных</h2>
+      <ol>
+        <li><strong>Удаление локальных данных на устройстве:</strong> откройте <em>Настройки Android → Приложения → Форма → Хранилище → Очистить данные</em> (или просто удалите приложение с устройства).</li>
+        <li><strong>Удаление резервных копий на Google Диске (если вы включали облачный бэкап):</strong> откройте Google Диск в браузере → <em>Настройки → Управление приложениями → Форма → Параметры → Удалить скрытые данные приложения</em>.</li>
+        <li><strong>Удаление API-ключа Gemini (если вы подключали ИИ-тренера):</strong> удалите ключ в настройках приложения «Форма» и, при необходимости, отзовите ключ в <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>.</li>
+        <li><strong>Запрос разработчику:</strong> если у вас остались вопросы или вы хотите получить подтверждение отсутствия данных, напишите на <strong>vlakin3301.info@gmail.com</strong> с темой <em>«Запрос на удаление данных — Форма»</em>.</li>
+      </ol>
+
+      <h2>Какие типы данных удаляются и сроки хранения</h2>
+      <ul>
+        <li><strong>Удаляются полностью и немедленно:</strong> профиль (пол, возраст, рост, вес), вся история тренировок, подходы, веса, замеры тела, пользовательские упражнения, заметки, настройки приложения и локальный PIN-хэш.</li>
+        <li><strong>Сохраняемые данные:</strong> разработчик <strong>не сохраняет</strong> никаких пользовательских данных (срок хранения на серверах разработчика — <strong>0 дней</strong>).</li>
+      </ul>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="en" class="card">
+      <h1>Data Deletion Instructions — Forma (Форма)</h1>
+      <p class="meta">
+        App: <strong>Forma — Workout Log &amp; Gym (com.forma.forma_app)</strong><br />
+        Developer: <strong>Fitness_Forma</strong><br />
+        Support Email: <strong>vlakin3301.info@gmail.com</strong>
+      </p>
+
+      <p>
+        <strong>Forma</strong> does not require account creation and <strong>does not store any user data on developer-owned servers</strong>.
+        You have complete control over deleting your data at any time.
+      </p>
+
+      <h2>Step-by-Step Data Deletion Instructions</h2>
+      <ol>
+        <li><strong>Delete local data on your device:</strong> go to <em>Android Settings → Apps → Forma → Storage → Clear Data</em> (or uninstall the app).</li>
+        <li><strong>Delete Google Drive backups (if enabled):</strong> open Google Drive on the web → <em>Settings → Manage Apps → Forma → Options → Delete hidden app data</em>.</li>
+        <li><strong>Remove Gemini API key (if used for AI Coach):</strong> clear the key inside Forma's settings and optionally revoke it in <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>.</li>
+        <li><strong>Contact the developer:</strong> if you need assistance or confirmation, email <strong>vlakin3301.info@gmail.com</strong> with the subject <em>"Data Deletion Request — Forma"</em>.</li>
+      </ol>
+
+      <h2>Data Types Deleted &amp; Retention Period</h2>
+      <ul>
+        <li><strong>Permanently deleted immediately:</strong> profile details (sex, age, height, body weight), all workout logs, sets, weights, body measurements, custom exercises, notes, app settings, and local PIN hash.</li>
+        <li><strong>Data retained:</strong> none. The developer retains <strong>zero</strong> user data on external servers (retention period: <strong>0 days</strong>).</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности / Privacy Policy — Форма (Forma)</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e8ecf1;
+      --muted: #9aa4b2;
+      --accent: #3b82f6;
+      --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #2563eb;
+        --border: #e5e7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+    .notice {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-nav">
+      <a href="#ru">Русский</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- RUSSIAN -->
+    <section id="ru" class="card">
+      <h1>Политика конфиденциальности приложения «Форма» (Forma)</h1>
+      <p class="meta">
+        Идентификатор приложения: <strong>com.forma.forma_app</strong><br />
+        Разработчик: <strong>Fitness_Forma</strong><br />
+        Контактный e-mail: <strong>vlakin3301.info@gmail.com</strong><br />
+        Дата последнего обновления: <strong>21 декабря 2026 г.</strong>
+      </p>
+
+      <p>
+        Приложение <strong>«Форма» (Forma)</strong> создано по принципу приоритета конфиденциальности (<em>local-first</em>).
+        Мы не требуем создания учётной записи, не показываем рекламу и не собираем ваши данные на собственных серверах.
+      </p>
+
+      <h2>1. Какие данные хранятся в приложении</h2>
+      <p>Все данные, которые вы вводите в приложении, хранятся <strong>локально на вашем устройстве</strong>:</p>
+      <ul>
+        <li>параметры профиля (пол, возраст, рост, вес тела, уровень подготовки);</li>
+        <li>дневник тренировок (упражнения, подходы, веса, повторения, заметки, календарь);</li>
+        <li>замеры тела и история прогресса;</li>
+        <li>пользовательские упражнения и настройки приложения (включая локальный хэш PIN-кода, если включена блокировка).</li>
+      </ul>
+
+      <h2>2. Разрешения устройства</h2>
+      <ul>
+        <li><strong>Микрофон (RECORD_AUDIO)</strong> — используется исключительно по вашей инициативе для голосового ввода тренировок. Аудиозапись не ведётся в фоновом режиме.</li>
+        <li><strong>Биометрия (USE_BIOMETRIC)</strong> — используется только для локальной разблокировки приложения средствами Android. Биометрические данные никогда не считываются, не хранятся и не передаются приложением.</li>
+        <li><strong>Уведомления и фоновый сервис (POST_NOTIFICATIONS, FOREGROUND_SERVICE)</strong> — используются для отображения активного таймера отдыха между подходами.</li>
+        <li><strong>Интернет (INTERNET)</strong> — не требуется для основной работы дневника. Используется только при добровольном включении функций ИИ-тренера / голосового парсера или облачного резервного копирования на Google Диск.</li>
+      </ul>
+
+      <h2>3. Опциональные сторонние сервисы</h2>
+      <p>Разработчик не имеет собственных серверов и не получает копии ваших данных. По вашему прямому выбору приложение может обмениваться данными по защищённому протоколу HTTPS со следующими сервисами Google:</p>
+      <ul>
+        <li>
+          <strong>Google Gemini API (ИИ-тренер и голосовой парсер тренировок):</strong>
+          активируется только если вы самостоятельно добавили собственный API-ключ Gemini в настройках.
+          При обращении к ИИ-тренеру в Google Gemini API передаются сводка вашего профиля (пол, возраст, рост, вес), недавние тренировки, рабочие веса и ваш вопрос.
+          При голосовом вводе передаётся записанный вами аудиофрагмент или текст для распознавания упражнений.
+          Обработка этих данных регулируется <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политикой конфиденциальности Google</a> и условиями Gemini API.
+        </li>
+        <li>
+          <strong>Google Диск (резервное копирование):</strong>
+          активируется только по вашему желанию. Резервные копии в формате JSON сохраняются исключительно в скрытой папке приложения (<code>appDataFolder</code>) вашего личного Google Диска. Разработчик не имеет доступа к вашим файлам на Google Диске.
+        </li>
+      </ul>
+
+      <h2>4. Реклама и аналитика</h2>
+      <p>
+        Приложение <strong>не содержит рекламы</strong> и не использует сторонние рекламные трекеры или SDK для отслеживания поведения пользователей.
+      </p>
+
+      <h2>5. Отказ от медицинской ответственности</h2>
+      <div class="notice">
+        <p>
+          Приложение «Форма» и встроенный ИИ-тренер предназначены исключительно для ведения дневника силовых тренировок и информационных целей.
+          Они не являются медицинским изделием и не заменяют консультацию врача или сертифицированного специалиста.
+        </p>
+      </div>
+
+      <h2>6. Возрастные ограничения (конфиденциальность детей)</h2>
+      <p>
+        Приложение предназначено для пользователей в возрасте от 18 лет (или от 16 лет с согласия родителей) и не предназначено для детей младше 13 лет. Мы сознательно не собираем данные детей младше 13 лет.
+      </p>
+
+      <h2>7. Хранение и удаление данных</h2>
+      <p>
+        Вы полностью контролируете свои данные. Вы можете в любой момент удалить отдельные тренировки, очистить данные приложения в настройках Android или удалить приложение с устройства — все локальные данные будут безвозвратно удалены.
+        Резервные копии на Google Диске можно удалить через настройки Google Диска (раздел «Управление приложениями»).
+      </p>
+
+      <h2>8. Контакты</h2>
+      <p>
+        По вопросам конфиденциальности и работы приложения свяжитесь с разработчиком по адресу:
+        <strong>vlakin3301.info@gmail.com</strong>.
+      </p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="en" class="card">
+      <h1>Privacy Policy — Forma (Форма)</h1>
+      <p class="meta">
+        Application ID: <strong>com.forma.forma_app</strong><br />
+        Developer: <strong>Fitness_Forma</strong><br />
+        Support Email: <strong>vlakin3301.info@gmail.com</strong><br />
+        Last Updated: <strong>December 21, 2026</strong>
+      </p>
+
+      <p>
+        <strong>Forma</strong> is built with a privacy-first, <em>local-first</em> architecture.
+        We do not require account registration, we do not show advertisements, and we do not collect or store your personal data on developer-owned servers.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>All workout and profile data you enter is stored <strong>locally on your device</strong>:</p>
+      <ul>
+        <li>athlete profile (sex, age, height, body weight, experience level);</li>
+        <li>workout logs (exercises, sets, weights, reps, notes, workout history);</li>
+        <li>body measurements and strength progress analytics;</li>
+        <li>custom exercises and app settings (including a locally stored PIN hash if App Lock is enabled).</li>
+      </ul>
+
+      <h2>2. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone (RECORD_AUDIO):</strong> used strictly on-demand when you tap voice workout logging. Audio is never recorded in the background.</li>
+        <li><strong>Biometrics (USE_BIOMETRIC):</strong> used solely to unlock the app locally via Android's native biometric prompt. Biometric data is never accessed, stored, or transmitted by Forma.</li>
+        <li><strong>Notifications &amp; Foreground Service (POST_NOTIFICATIONS, FOREGROUND_SERVICE):</strong> used to display an active rest countdown timer between sets.</li>
+        <li><strong>Internet (INTERNET):</strong> not required for offline workout tracking. Used only if you explicitly enable optional AI Coach / Voice Parser features or Google Drive backup.</li>
+      </ul>
+
+      <h2>3. Optional Third-Party Services</h2>
+      <p>We do not operate backend servers. If you voluntarily enable optional cloud/AI features, data is transmitted encrypted over HTTPS directly between your device and Google services:</p>
+      <ul>
+        <li>
+          <strong>Google Gemini API (AI Coach &amp; Voice Workout Parser):</strong>
+          enabled only when you provide your own Gemini API key (BYOK).
+          When you request coaching advice, a training summary (profile stats, recent workouts, working weights, and your message) is sent to the Google Gemini API.
+          When using voice logging, the recorded audio clip or text is sent to parse exercises and sets.
+          Processing is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and Gemini API terms.
+        </li>
+        <li>
+          <strong>Google Drive Backup:</strong>
+          optional user-initiated backup storing JSON snapshots in your personal Google Drive hidden app folder (<code>appDataFolder</code>). The developer has no access to your Google Drive files.
+        </li>
+      </ul>
+
+      <h2>4. Advertising and Analytics</h2>
+      <p>
+        Forma contains <strong>no advertisements</strong> and includes no third-party ad networks or behavioral tracking SDKs.
+      </p>
+
+      <h2>5. Fitness &amp; Health Disclaimer</h2>
+      <div class="notice">
+        <p>
+          Forma and its optional AI Coach are intended solely for general fitness tracking and informational purposes.
+          They do not provide medical advice, diagnosis, or treatment.
+        </p>
+      </div>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Forma is intended for adults (18+) and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>7. Data Retention and Deletion</h2>
+      <p>
+        You have full control over your data. You can delete individual entries inside the app, clear app storage in Android Settings, or uninstall the app to permanently remove all local data.
+        Optional Google Drive backups can be deleted directly from your Google Drive settings (Manage Apps).
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at:
+        <strong>vlakin3301.info@gmail.com</strong>.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
